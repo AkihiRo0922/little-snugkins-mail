@@ -1,7 +1,12 @@
 {"letters":[
 {"id":"thanks-2026-12-28-a",
-"to":["SFHJ-RGPP","PYJH-EZBG","ERXB-LWEK"],
+"to":["SFHJ-RGPP","PYJH-EZBG","ERXB-LWEK","G356-UJTG"],
 "title":"Thank you for testing!",
 "text":["Thank you for testing! Here are 1,000 coins."],
+"coins":1000},
+{"id":"gift-2027-01-01-a",
+"to":["SFHJ-RGPP","PYJH-EZBG","ERXB-LWEK","G356-UJTG"],
+"title":"Happy New Year!",
+"text":["Thank you for helping us test the game. Here are another 1,000 coins."],
 "coins":1000}
 ]}
